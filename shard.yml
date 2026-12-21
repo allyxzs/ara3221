@@ -1,0 +1,10 @@
+name: ara3221
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Leatherwork Batch Estimator — estimates yield, losses and material per finished piece in a leatherwork batch (ARA 3221, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3221:
+    main: src/main.cr
